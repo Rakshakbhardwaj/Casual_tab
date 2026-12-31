@@ -3,7 +3,7 @@
 A calm new tab page with modes, movable and resizable widgets, wallpapers and an app dock. Plain HTML, CSS and JavaScript with no build step.
 
 <p align="center">
-  <img src="./hero.png" width="400" alt="CasualTab Logo">
+  <img src="./hero.png" width="800" alt="CasualTab Logo">
 </p>
 
 
