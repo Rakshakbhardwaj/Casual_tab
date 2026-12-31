@@ -1,17 +1,12 @@
 # newTab dashboard
 
 A calm new tab page with modes, movable and resizable widgets, wallpapers and an app dock. Plain HTML, CSS and JavaScript with no build step.
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
+
 <p align="center">
   <img src="./hero.png" width="250" alt="CasualTab Logo">
 </p>
 
 
-=======
-![alt text](77031888-ea64-4cd0-bbbc-02f7de29dba8.png)
->>>>>>> 78a228f (Update project and remove deleted files)
 ## Install
 1. Download or clone this repository.
 2. Open `chrome://extensions` and turn on **Developer mode**.
