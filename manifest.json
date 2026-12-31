@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "newTab dashboard",
+  "version": "0.3.0",
+  "description": "A calm new tab with modes and widgets.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "favicon"
+  ],
+  "host_permissions": [
+    "https://github.com/*",
+    "https://geocoding-api.open-meteo.com/*",
+    "https://api.open-meteo.com/*"
+  ]
+}
