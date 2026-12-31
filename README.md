@@ -1,7 +1,8 @@
 # newTab dashboard
 
 A calm new tab page with modes, movable and resizable widgets, wallpapers and an app dock. Plain HTML, CSS and JavaScript with no build step.
-![Uploading image.png…]()
+![Uploading 77031888-ea64-4cd0-bbbc-02f7de29dba8.png…]()
+
 
 ## Install
 1. Download or clone this repository.
